@@ -31,4 +31,4 @@ corepack pnpm build
 - Build output directory: `build/client`
 - Node.js version: `22.23.1`
 
-当前 canonical 域名仍为 `oakvox.com`。注册并启用 LENSHEAR 正式域名后，应同步更新页面 metadata、`sitemap.xml`、`robots.txt`、`llms.txt` 和 Cloudflare Pages 重定向。
+正式域名为 `lenshear.com`。页面 metadata、`sitemap.xml`、`robots.txt` 和 `llms.txt` 均以该域名为准。

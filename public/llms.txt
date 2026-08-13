@@ -5,8 +5,8 @@ LENSHEAR is an independent product engineering practice building precise, depend
 
 ## Pages
 
-- [中文首页](https://oakvox.com/)
-- [English home](https://oakvox.com/en/)
+- [中文首页](https://lenshear.com/)
+- [English home](https://lenshear.com/en/)
 
 ## Privacy
 
