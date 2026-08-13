@@ -1,0 +1,9 @@
+node_modules/
+build/
+brand/
+.react-router/
+.DS_Store
+.env
+.env.*
+!.env.example
+.playwright-mcp/

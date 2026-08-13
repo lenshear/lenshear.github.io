@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="165 54 182 294" role="img" aria-label="Acorn with infinite energy">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8fb96"/>
+      <stop offset="0.48" stop-color="#a9df61"/>
+      <stop offset="1" stop-color="#7dac3d"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#95ca4e"/>
+      <stop offset="1" stop-color="#4d6e2a"/>
+    </linearGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#efffd2" stop-opacity="0.58"/>
+      <stop offset="0.44" stop-color="#ceff82" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ceff82" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="energy" x1="204" y1="0" x2="308" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#efffd2" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#f4ffdf" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#efffd2" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="fruit">
+      <path d="M190 178 C197 248 218 306 256 340 C294 306 315 248 322 178 C287 162 225 162 190 178 Z"/>
+    </clipPath>
+    <filter id="glow" x="-60%" y="-80%" width="220%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M190 178 C197 248 218 306 256 340 C294 306 315 248 322 178 C287 162 225 162 190 178 Z" fill="url(#body)"/>
+  <g clip-path="url(#fruit)">
+    <ellipse cx="256" cy="254" rx="82" ry="66" fill="url(#core)"/>
+    <path d="M204 256 C204 231 224 230 256 256 C288 282 308 281 308 256 C308 231 288 230 256 256 C224 282 204 281 204 256 Z" fill="none" stroke="#d8ff96" stroke-width="12" opacity="0.12" filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M204 256 C204 231 224 230 256 256 C288 282 308 281 308 256 C308 231 288 230 256 256 C224 282 204 281 204 256 Z" fill="none" stroke="url(#energy)" stroke-width="3.4" opacity="0.7" filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="256" r="4.5" fill="#f4ffdf" opacity="0.72" filter="url(#glow)"/>
+  </g>
+  <path d="M174 177 C185 126 218 98 256 98 C294 98 327 126 338 177 C301 198 211 198 174 177 Z" fill="url(#cap)"/>
+  <path d="M256 100 C254 82 263 70 279 64" fill="none" stroke="#b9f566" stroke-width="8" stroke-linecap="round"/>
+  <path d="M210 198 C214 247 228 290 250 318" fill="none" stroke="#f1ffd4" stroke-width="3" stroke-linecap="round" opacity="0.26"/>
+</svg>

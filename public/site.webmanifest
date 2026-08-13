@@ -1,0 +1,11 @@
+{
+  "name": "栎环 / LENSHEAR",
+  "short_name": "LENSHEAR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0d0b",
+  "theme_color": "#0a0d0b",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

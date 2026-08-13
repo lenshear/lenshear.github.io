@@ -1,0 +1,14 @@
+# LENSHEAR / 栎环
+
+LENSHEAR is an independent product engineering practice building precise, dependable intelligent products.
+栎环是一项独立产品工程实践，专注高质量智能产品、数字体验与软件系统工程。
+
+## Pages
+
+- [中文首页](https://oakvox.com/)
+- [English home](https://oakvox.com/en/)
+
+## Privacy
+
+The interactive signal lab runs entirely in the browser. It does not upload user input or call a remote API.
+交互式信号实验完全在浏览器中运行，不上传用户输入，也不调用远端 API。
