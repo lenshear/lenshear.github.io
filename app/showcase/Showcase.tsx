@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import type { Locale, SiteCopy } from "./content";
 import { SignalLab } from "./SignalLab";
+import { Work } from "./Work";
 
 type ShowcaseProps = {
   locale: Locale;
@@ -133,8 +134,9 @@ export function Showcase({ locale, copy }: ShowcaseProps) {
         <Brand locale={locale} />
         <nav className="site-nav" aria-label={locale === "zh" ? "主要导航" : "Main navigation"}>
           <a href="#capabilities">{copy.nav[0]}</a>
-          <a href="#lab">{copy.nav[1]}</a>
-          <a href="#method">{copy.nav[2]}</a>
+          <a href="#work">{copy.nav[1]}</a>
+          <a href="#lab">{copy.nav[2]}</a>
+          <a href="#method">{copy.nav[3]}</a>
         </nav>
         <a className="language-switch" href={langHref} hrefLang={locale === "zh" ? "en" : "zh-CN"}>
           <span className="language-dot" /> {langLabel}
@@ -200,6 +202,8 @@ export function Showcase({ locale, copy }: ShowcaseProps) {
             ))}
           </div>
         </section>
+
+        <Work locale={locale} copy={copy.work} />
 
         <section className="lab-section" id="lab" aria-labelledby="lab-title">
           <div className="section-shell">

@@ -7,10 +7,10 @@ export function meta(_: Route.MetaArgs) {
     { title: "栎环｜独立产品工程实践" },
     {
       name: "description",
-      content: "栎环是一项独立产品工程实践，以高密度技术和严谨设计，把前沿智能变成可靠、高完成度的产品。",
+      content: "栎环是一项独立产品工程实践，专注 AI 原生交付：以验收判据、测试证据和 runbook，把 AI 放进真实业务流程。作品包括 Events Timeline、Approval Flow 与 Learn Pack（均为自建项目）。",
     },
     { property: "og:title", content: "栎环｜独立产品工程实践" },
-    { property: "og:description", content: "从隐藏结构到高完成度产品，以高密度工程解决高难度问题。" },
+    { property: "og:description", content: "AI 原生交付：验收判据、测试证据、失败处理与 runbook，以及可公开体验的自建产品作品。" },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://lenshear.com/" },
     { property: "og:site_name", content: "栎环" },

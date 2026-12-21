@@ -7,10 +7,10 @@ export function meta(_: Route.MetaArgs) {
     { title: "LENSHEAR | Independent product engineering" },
     {
       name: "description",
-      content: "LENSHEAR is an independent product engineering practice turning advanced intelligence into precise, dependable products.",
+      content: "LENSHEAR is an independent product engineering practice focused on AI-native delivery: acceptance criteria, test evidence and runbooks that put AI into real business workflows. Self-initiated work includes Events Timeline, Approval Flow and Learn Pack.",
     },
     { property: "og:title", content: "LENSHEAR | Independent product engineering" },
-    { property: "og:description", content: "High-density engineering for precise, dependable intelligent products." },
+    { property: "og:description", content: "AI-native delivery: written acceptance criteria, test evidence, failure handling and runbooks, plus public self-initiated product work." },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://lenshear.com/en/" },
     { property: "og:site_name", content: "LENSHEAR" },

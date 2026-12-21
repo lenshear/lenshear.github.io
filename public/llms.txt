@@ -5,8 +5,14 @@ LENSHEAR is an independent product engineering practice building precise, depend
 
 ## Pages
 
-- [中文首页](https://lenshear.com/)
-- [English home](https://lenshear.com/en/)
+- [中文首页](https://lenshear.com/) — includes the Work section (#work) with self-initiated products and AI-native delivery notes
+- [English home](https://lenshear.com/en/) — includes the Work section (#work) with self-initiated products and AI-native delivery notes
+
+## Work (self-initiated, not client engagements)
+
+- Events Timeline — evidence-first timelines. Demo: https://events.oakyell.com · Source: https://github.com/lenshear/events-timeline
+- Approval Flow — purchase request and approval workflow. Demo: https://approval.oakyell.com · Source: https://github.com/lenshear/approval-flow
+- Learn Pack — on-demand study packs (lecture-notes PDF, 10-question quiz, grading). Demo: https://learn.oakyell.com · Source: https://github.com/lenshear/learn-pack
 
 ## Privacy
 
