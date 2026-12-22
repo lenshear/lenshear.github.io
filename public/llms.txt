@@ -14,6 +14,10 @@ LENSHEAR is an independent product engineering practice building precise, depend
 - Approval Flow — purchase request and approval workflow. Demo: https://approval.oakyell.com · Source: https://github.com/lenshear/approval-flow
 - Learn Pack — on-demand study packs (lecture-notes PDF, 10-question quiz, grading). Demo: https://learn.oakyell.com · Source: https://github.com/lenshear/learn-pack
 
+## Contact
+
+Email: zhchuan7@gmail.com · mailto:zhchuan7@gmail.com
+
 ## Privacy
 
 The interactive signal lab runs entirely in the browser. It does not upload user input or call a remote API.

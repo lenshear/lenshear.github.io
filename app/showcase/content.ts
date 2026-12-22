@@ -1,5 +1,7 @@
 export type Locale = "zh" | "en";
 
+export const CONTACT_EMAIL = "zhchuan7@gmail.com";
+
 export type WorkItem = {
   slug: string;
   index: string;
@@ -43,8 +45,9 @@ export type SiteCopy = {
     nodes: string[];
   };
   method: { index: string; title: string; body: string; steps: Array<{ no: string; title: string; body: string }> };
+  contact: { index: string; title: string; body: string; action: string };
   closing: { kicker: string; title: string; body: string; action: string };
-  footer: { statement: string; status: string; top: string };
+  footer: { statement: string; status: string; top: string; contactLabel: string };
 };
 
 export const content: Record<Locale, SiteCopy> = {
@@ -193,13 +196,19 @@ export const content: Record<Locale, SiteCopy> = {
         { no: "04", title: "持续演进", body: "以数据和反馈驱动迭代，让产品保持可维护与可适应。" },
       ],
     },
+    contact: {
+      index: "05 / 联系",
+      title: "有具体的产品或系统问题，\n可以直接写信。",
+      body: "无论是 AI 原生交付、产品工程还是系统设计，都欢迎写信说明背景、约束与预期结果。我会直接回复。",
+      action: "发送邮件",
+    },
     closing: {
       kicker: "BUILD WHAT MATTERS",
       title: "真正的结构，藏在表象之下。",
       body: "我以技术看见它，以工程实现它，并把每一个细节做到可交付。",
       action: "回到技术现场",
     },
-    footer: { statement: "看见结构，制造未来。", status: "SYSTEM ONLINE", top: "返回顶部" },
+    footer: { statement: "看见结构，制造未来。", status: "SYSTEM ONLINE", top: "返回顶部", contactLabel: "联系" },
   },
   en: {
     nav: ["Capabilities", "Work", "Live Lab", "Method"],
@@ -346,12 +355,18 @@ export const content: Record<Locale, SiteCopy> = {
         { no: "04", title: "Keep evolving", body: "Use evidence and feedback to keep the product maintainable, useful, and adaptable." },
       ],
     },
+    contact: {
+      index: "05 / CONTACT",
+      title: "Have a concrete product\nor systems problem?",
+      body: "For AI-native delivery, product engineering, or systems design, write with the background, constraints, and expected outcome. I reply directly.",
+      action: "Send an email",
+    },
     closing: {
       kicker: "BUILD WHAT MATTERS",
       title: "The real structure lives beneath the surface.",
       body: "I reveal it through technology, realize it through engineering, and finish every detail for delivery.",
       action: "Return to the lab",
     },
-    footer: { statement: "See structure. Build what follows.", status: "SYSTEM ONLINE", top: "Back to top" },
+    footer: { statement: "See structure. Build what follows.", status: "SYSTEM ONLINE", top: "Back to top", contactLabel: "Contact" },
   },
 };
