@@ -45,7 +45,6 @@ export type SiteCopy = {
     nodes: string[];
   };
   method: { index: string; title: string; body: string; steps: Array<{ no: string; title: string; body: string }> };
-  contact: { index: string; title: string; body: string; action: string };
   closing: { kicker: string; title: string; body: string; action: string };
   footer: { statement: string; status: string; top: string; contactLabel: string };
 };
@@ -195,12 +194,6 @@ export const content: Record<Locale, SiteCopy> = {
         { no: "03", title: "构建系统", body: "从真实链路纵向切入，让架构围绕已验证的需求形成。" },
         { no: "04", title: "持续演进", body: "以数据和反馈驱动迭代，让产品保持可维护与可适应。" },
       ],
-    },
-    contact: {
-      index: "05 / 联系",
-      title: "有具体的产品或系统问题，\n可以直接写信。",
-      body: "无论是 AI 原生交付、产品工程还是系统设计，都欢迎写信说明背景、约束与预期结果。我会直接回复。",
-      action: "发送邮件",
     },
     closing: {
       kicker: "BUILD WHAT MATTERS",
@@ -354,12 +347,6 @@ export const content: Record<Locale, SiteCopy> = {
         { no: "03", title: "Build the system", body: "Start with a real end-to-end path and form the architecture around demonstrated needs." },
         { no: "04", title: "Keep evolving", body: "Use evidence and feedback to keep the product maintainable, useful, and adaptable." },
       ],
-    },
-    contact: {
-      index: "05 / CONTACT",
-      title: "Have a concrete product\nor systems problem?",
-      body: "For AI-native delivery, product engineering, or systems design, write with the background, constraints, and expected outcome. I reply directly.",
-      action: "Send an email",
     },
     closing: {
       kicker: "BUILD WHAT MATTERS",
