@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import type { Locale, SiteCopy } from "./content";
+import { CONTACT_EMAIL, type Locale, type SiteCopy } from "./content";
 import { SignalLab } from "./SignalLab";
 import { Work } from "./Work";
 
@@ -233,6 +233,21 @@ export function Showcase({ locale, copy }: ShowcaseProps) {
           </ol>
         </section>
 
+        <section className="contact section-shell" id="contact" aria-labelledby="contact-title">
+          <div className="section-label"><span>{copy.contact.index}</span><i /></div>
+          <div className="contact-layout">
+            <h2 id="contact-title">{copy.contact.title.split("\n").map((line) => <span key={line}>{line}</span>)}</h2>
+            <div className="contact-copy">
+              <p>{copy.contact.body}</p>
+              <a className="contact-link" href={`mailto:${CONTACT_EMAIL}`}>
+                <span>{copy.contact.action}</span>
+                <strong>{CONTACT_EMAIL}</strong>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section className="closing" aria-labelledby="closing-title">
           <div className="closing-rings" aria-hidden="true"><i /><i /><i /><i /><i /></div>
           <div className="closing-content">
@@ -247,10 +262,19 @@ export function Showcase({ locale, copy }: ShowcaseProps) {
       <footer className="site-footer">
         <Brand locale={locale} />
         <p>{copy.footer.statement}</p>
+        <a className="footer-contact" href={`mailto:${CONTACT_EMAIL}`}>
+          <span>{copy.footer.contactLabel}</span>
+          <strong>{CONTACT_EMAIL}</strong>
+        </a>
         <div className="footer-status"><span /> {copy.footer.status}</div>
         <a href="#top">{copy.footer.top} ↑</a>
         <small>© {new Date().getFullYear()} {locale === "zh" ? "栎环" : "LENSHEAR"}</small>
       </footer>
+
+      <a className="contact-dock" href={`mailto:${CONTACT_EMAIL}`}>
+        <span>{locale === "zh" ? "联系" : "Contact"}</span>
+        <strong>{CONTACT_EMAIL}</strong>
+      </a>
     </div>
   );
 }
